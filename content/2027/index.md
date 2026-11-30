@@ -10,7 +10,7 @@ OSCW 2027 will take place after [Real World Crypto](https://rwc.iacr.org/2027/) 
 
 We are requesting proposals for in-person sessions, both presentations and hands-on/interactive demonstrations, on topics of interest to those who work on and with open source cryptography.
 
-Sessions are offered in three lengths: **20 minutes** (with 5 minutes Q&A), **35 minutes** (with 5 minutes Q&A), and **50 minutes** (with 5 minutes Q&A), with an additional 5-minute break between sessions. We especially encourage interactive and workshop-style sessions.
+Sessions are offered in three lengths: **20, 35, or 50 minutes of presentation**, each followed by 5 minutes of Q&A and a 5-minute changeover (30-, 45-, and 60-minute slots on the schedule). Interactive sessions can use their presentation and Q&A time however they like. We especially encourage interactive and workshop-style sessions.
 
 We plan to record sessions and release recordings under the [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) license, subject to speaker consent.
 
