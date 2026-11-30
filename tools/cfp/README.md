@@ -19,7 +19,9 @@ Phase 2 form ◀──────────────── prefilled link 
 1. **Copy last year's forms** (or build them from the specs below). Update the
    year, dates, and session lengths. Finalize the questions *before* opening:
    Forms inserts columns for new questions, which can shift the `Submission ID`
-   column the script adds.
+   column the script adds. To build the phase-1 form from scratch, paste
+   [`apps-script/BuildProposalForm.gs`](apps-script/BuildProposalForm.gs)
+   into an empty form's ⋮ > Script editor and run `buildProposalForm`.
 2. **Link the phase-1 form to a new Sheet** (Responses > Link to Sheets).
 3. **Add tabs to that Sheet:**
    - `Config`, column A key / column B value:
@@ -97,7 +99,7 @@ column), allow response editing.
 | Presenter affiliation(s) | Short answer | |
 | **Session title** | Short answer | |
 | Session type | Multiple choice | Presentation / Interactive or hands-on / Panel / Other |
-| Preferred length | Checkboxes | 20, 35, or 50 minutes (each including 5 minutes of Q&A) |
+| Preferred length | Checkboxes | 20, 35, or 50 minutes of presentation (30-, 45-, or 60-minute slots, each with 5 minutes of Q&A and a 5-minute changeover) |
 | Abstract | Paragraph | Response validation: length ≤ 2000 characters. "What will attendees see in the program?" |
 | Outline | Paragraph | "Major sections with rough timings, e.g. *Intro (3 min)*." |
 | Audience and takeaways | Paragraph | "Who is this for, and what 2–3 things will they leave with?" |
@@ -133,7 +135,7 @@ Placeholders: `{{id}}`, `{{title}}`, `{{presenters}}`, `{{length}}`,
 ```
 Hi {{presenters}},
 
-We're delighted to accept "{{title}}" ({{id}}) for OSCW {{year}} as a {{length}}-minute session.
+We're delighted to accept "{{title}}" ({{id}}) for OSCW {{year}} with {{length}} minutes of presentation time, plus 5 minutes of Q&A.
 
 Please confirm the public details of your session (final title, abstract, bios, and recording consent) here:
 {{phase2_link}}
