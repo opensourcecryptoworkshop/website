@@ -14,7 +14,7 @@ Sessions are offered in three lengths: **20, 35, or 50 minutes of presentation**
 
 We plan to record sessions and release recordings under the [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) license, subject to speaker consent.
 
-**Submission form and deadline: to be announced.**
+Please submit your proposal using the [Call for Proposals form](https://docs.google.com/forms/d/e/1FAIpQLSeY5d_ibKc4BqvoHGY3jJc6F-gNc9gyidauoc61mHsuC-sRBA/viewform). **Submissions are due 31 January 2027 at 23:59 UTC.** The organizers will be in touch in early February 2027. Stipends for speakers are available.
 
 See the [Submission Guidance](/submission-guidance/) for what a proposal should include and how proposals are reviewed.
 

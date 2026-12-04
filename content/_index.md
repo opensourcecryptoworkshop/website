@@ -15,6 +15,8 @@ The Open Source Cryptography Workshop (OSCW) brings together practitioners inter
 # Upcoming
 - [OSCW 2027](/2027): Friday, 9 April 2027, in Seattle, WA, USA, as an affiliated event of [Real World Crypto](https://rwc.iacr.org/2027/)
 
+The [Call for Proposals is open](/2027) through 31 January 2027.
+
 # Past
 - [OSCW 2026](/2026)
 - [OSCW 2025](/2025)
