@@ -4,7 +4,7 @@ description = "What to include in an OSCW session proposal and how proposals are
 weight = 10
 +++
 
-We're excited to have you participate in our Call for Proposals. Details are still to come, but as general guidance...
+We're excited to have you participate in our Call for Proposals. Below is what a proposal should include and how we review proposals. For the submission form and deadline, see the [OSCW 2027 page](/2027/).
 
 ## What to include
 
